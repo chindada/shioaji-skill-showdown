@@ -1,0 +1,51 @@
+{
+  "exchange": "TSE",
+  "code": "2890",
+  "date": [
+    2026,
+    5,
+    21
+  ],
+  "time": [
+    9,
+    20,
+    39,
+    959231
+  ],
+  "datetime": [
+    2026,
+    5,
+    21,
+    9,
+    20,
+    39,
+    959231
+  ],
+  "open": "29.8",
+  "avg_price": "29.86",
+  "close": "29.9",
+  "high": "30",
+  "low": "29.75",
+  "amount": "29900",
+  "total_amount": "110307300",
+  "volume": 1,
+  "total_volume": 3693,
+  "tick_type": 1,
+  "chg_type": 2,
+  "price_chg": "0.1",
+  "pct_chg": 33,
+  "bid_side_total_vol": 1803,
+  "ask_side_total_vol": 1325,
+  "bid_side_total_cnt": 144,
+  "ask_side_total_cnt": 64,
+  "closing_oddlot_shares": 0,
+  "closing_oddlot_close": null,
+  "closing_oddlot_amount": 0,
+  "closing_oddlot_bid_price": null,
+  "closing_oddlot_ask_price": null,
+  "fixed_trade_vol": 0,
+  "fixed_trade_amount": 0,
+  "suspend": false,
+  "simtrade": false,
+  "intraday_odd": false
+}

@@ -1,0 +1,31 @@
+# Secrets and local env — never commit
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+*.key
+credentials*
+auth.json
+.credentials.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Agent / editor local state (do not vendor transcripts with secrets)
+.claude/settings.local.json
+.codex/
+*.log
+logs/
+.DS_Store
+
+# Local skill-pack checkouts (install separately; do not vendor)
+.skill-packs/
