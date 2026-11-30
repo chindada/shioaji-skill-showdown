@@ -1,0 +1,3 @@
+{"type": "tick", "data": {"code": "2890", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 0, 0], "close": "29.9", "volume": 1, "tick_type": 1, "simtrade": false, "intraday_odd": false, "suspend": false}}
+{"type": "tick", "data": {"code": "2890", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 1, 0], "close": "30.0", "volume": 3, "amount": "90000", "tick_type": 1, "simtrade": false, "intraday_odd": false, "suspend": false}}
+{"type": "tick", "data": {"code": "2890", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 2, 0], "close": "29.95", "volume": 4, "tick_type": 2, "simtrade": false, "intraday_odd": false, "suspend": false}}

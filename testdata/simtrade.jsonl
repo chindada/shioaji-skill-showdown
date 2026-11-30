@@ -1,0 +1,5 @@
+{"type": "tick", "data": {"code": "2890", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 0, 0], "close": "29.9", "volume": 1, "tick_type": 1, "simtrade": false, "intraday_odd": false, "suspend": false}}
+{"type": "tick", "data": {"code": "2890", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 1, 0], "close": "31.0", "volume": 100, "tick_type": 2, "simtrade": true, "intraday_odd": false, "suspend": true}}
+{"type": "bid_ask", "data": {"code": "2890", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 2, 0], "bid_price": ["29.75"], "bid_volume": [337], "ask_price": ["29.8"], "ask_volume": [37], "simtrade": false, "intraday_odd": false, "suspend": false}}
+{"type": "bid_ask", "data": {"code": "2890", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 3, 0], "bid_price": ["31"], "bid_volume": [1], "ask_price": ["31.05"], "ask_volume": [1], "simtrade": true, "intraday_odd": false, "suspend": true}}
+{"type": "tick", "data": {"code": "2330", "exchange": "TSE", "datetime": [2026, 5, 21, 9, 0, 4, 0], "close": "1085", "volume": 5, "tick_type": 1, "simtrade": true, "intraday_odd": false, "suspend": false}}
